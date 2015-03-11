@@ -1,5 +1,3 @@
-# List of Pimcore plugins and area bricks
-
 ## Plugins
 *In order to be able to enhance pimcore and its already powerful core features, pimcore comes along with a [plugin API](https://www.pimcore.org/wiki/display/PIMCORE3/Plugin+Developer%27s+Guide)*
 
